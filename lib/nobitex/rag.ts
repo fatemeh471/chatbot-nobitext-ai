@@ -106,7 +106,7 @@ async function embed(input: string[]) {
       .sort((a, b) => (a.index ?? 0) - (b.index ?? 0))
       .map((row) => row.embedding);
 
-    if (ordered.length !== slice.length || ordered.some((row) => !Array.isArray(row))) {
+    if (ordered.length !== slice.length || ordered.some((row: any) => !Array.isArray(row))) {
       throw new Error("پاسخ embedding ناقص بود");
     }
 
