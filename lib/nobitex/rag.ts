@@ -101,7 +101,7 @@ async function embed(input: string[]) {
       data?: { embedding?: number[]; index?: number }[];
     };
     const rows = Array.isArray(json.data) ? json.data : [];
-    const ordered = rows
+    const ordered: any = rows
       .slice()
       .sort((a, b) => (a.index ?? 0) - (b.index ?? 0))
       .map((row) => row.embedding);
