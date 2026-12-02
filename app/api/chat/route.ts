@@ -6,7 +6,6 @@ import { runToolAgentLoop, streamText } from "@/lib/mcp";
 import { DEFAULT_MODEL } from "@/lib/openrouter";
 import { ChatMessage } from "../api.type";
 
-export const runtime = "nodejs";
 export const maxDuration = 60;
 
 export async function POST(request: Request) {
